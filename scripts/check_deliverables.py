@@ -45,6 +45,7 @@ STRUCTURE_FILES = [
     ("docs/分工指导.md", "分工指导"),
     ("docs/team.md", "分工表"),
     ("docs/testing.md", "测试记录"),
+    ("docs/report.md", "项目报告"),
     ("docs/prompts/v1.md", "提示词 V1"),
     ("docs/prompts/v2.md", "提示词 V2"),
     ("docs/prompts/v3.md", "提示词 V3"),

@@ -45,11 +45,15 @@ LabGuard 做两件事：
 LabGuard/
 ├── docs/
 │   ├── project.md          # 项目书（问题定义、设计、排期）
+│   ├── 环境准备.md          # 每个人按角色要装什么
 │   ├── 任务书.md            # 每个文件的写作规范 + 示例 + 完成标准
 │   ├── 分工指导.md          # 每人一份可执行清单
 │   ├── Dify部署指南.md       # Windows 上把 Dify 跑起来（含常见报错）
 │   ├── 方案比较.md          # 三个候选方案的选型记录
 │   ├── testing.md          # 测试记录（8–10 题）
+│   ├── report.md           # 报告五章骨架
+│   ├── 演示脚本.md          # 7 分钟怎么讲、演哪几个问题
+│   ├── 验收清单.md          # 对着课程要求逐项核对
 │   ├── team.md             # 分工表与贡献比例
 │   ├── prompts/            # 提示词 v1–v3
 │   └── screenshots/        # 工作流截图、前后对比
@@ -86,12 +90,14 @@ python scripts/check_deliverables.py
 | 想知道什么 | 看哪里 |
 |---|---|
 | 项目为什么这么做 | [docs/project.md](docs/project.md) |
+| **我的电脑要装什么** | [docs/环境准备.md](docs/环境准备.md) |
 | **具体怎么写字、格式长什么样** | [docs/任务书.md](docs/任务书.md) |
 | 我该干什么、怎么算做完 | [docs/分工指导.md](docs/分工指导.md) |
 | **怎么把 Dify 跑起来** | [docs/Dify部署指南.md](docs/Dify部署指南.md) |
 | 测试怎么记、缺陷怎么归因 | [docs/testing.md](docs/testing.md) |
 | 谁负责什么 | [docs/team.md](docs/team.md) |
 | 为什么选这个方案 | [docs/方案比较.md](docs/方案比较.md) |
+| **验收前一天核对什么** | [docs/验收清单.md](docs/验收清单.md) |
 | 给 AI 助手看的约束 | [AGENTS.md](AGENTS.md) |
 
 ## 把仓库丢给 AI 助手
