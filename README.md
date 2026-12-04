@@ -55,7 +55,7 @@ LabGuard/
 │   └── screenshots/        # 工作流截图、前后对比
 ├── knowledge/              # 知识库源文件，5 个分册
 ├── scripts/                # 交付物完整性检查
-├── dify/                   # 导出的应用配置（DSL）
+├── dify/                   # 工作流设计 + 导出的应用配置
 └── .github/workflows/      # CI
 ```
 
