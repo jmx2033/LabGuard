@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak
+~$*
+
+# 密钥与本地配置
+.env
+.env.*
+
+# 截图：只提交关键对比图，大图不入库
+docs/screenshots/*.psd
+docs/screenshots/*.raw
+docs/screenshots/*.mp4
