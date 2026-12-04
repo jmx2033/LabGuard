@@ -45,7 +45,9 @@ LabGuard 做两件事：
 LabGuard/
 ├── docs/
 │   ├── project.md          # 项目书（问题定义、设计、排期）
+│   ├── 任务书.md            # 每个文件的写作规范 + 示例 + 完成标准
 │   ├── 分工指导.md          # 每人一份可执行清单
+│   ├── 方案比较.md          # 三个候选方案的选型记录
 │   ├── testing.md          # 测试记录（8–10 题）
 │   ├── team.md             # 分工表与贡献比例
 │   ├── prompts/            # 提示词 v1–v3
@@ -83,7 +85,21 @@ python scripts/check_deliverables.py
 | 想知道什么 | 看哪里 |
 |---|---|
 | 项目为什么这么做 | [docs/project.md](docs/project.md) |
+| **具体怎么写字、格式长什么样** | [docs/任务书.md](docs/任务书.md) |
 | 我该干什么、怎么算做完 | [docs/分工指导.md](docs/分工指导.md) |
 | 测试怎么记、缺陷怎么归因 | [docs/testing.md](docs/testing.md) |
 | 谁负责什么 | [docs/team.md](docs/team.md) |
+| 为什么选这个方案 | [docs/方案比较.md](docs/方案比较.md) |
 | 给 AI 助手看的约束 | [AGENTS.md](AGENTS.md) |
+
+## 把仓库丢给 AI 助手
+
+这个仓库可以整份交给 AI 助手（Claude Code、Cursor、Codex 等）干活。它会自动读 `AGENTS.md`，然后：
+
+1. 跑自检脚本看缺什么
+2. 读 `docs/任务书.md` 里对应那一节
+3. 按模板写，写完自己验证
+
+**前提是你告诉它写哪个文件**。它不知道你要补哪一册，所以第一句话要说清楚，例如：
+
+> 读 AGENTS.md 和 docs/任务书.md 第二节，把 knowledge/02-试剂常识.md 补到 10 条。
