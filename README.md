@@ -47,6 +47,7 @@ LabGuard/
 │   ├── project.md          # 项目书（问题定义、设计、排期）
 │   ├── 任务书.md            # 每个文件的写作规范 + 示例 + 完成标准
 │   ├── 分工指导.md          # 每人一份可执行清单
+│   ├── Dify部署指南.md       # Windows 上把 Dify 跑起来（含常见报错）
 │   ├── 方案比较.md          # 三个候选方案的选型记录
 │   ├── testing.md          # 测试记录（8–10 题）
 │   ├── team.md             # 分工表与贡献比例
@@ -87,6 +88,7 @@ python scripts/check_deliverables.py
 | 项目为什么这么做 | [docs/project.md](docs/project.md) |
 | **具体怎么写字、格式长什么样** | [docs/任务书.md](docs/任务书.md) |
 | 我该干什么、怎么算做完 | [docs/分工指导.md](docs/分工指导.md) |
+| **怎么把 Dify 跑起来** | [docs/Dify部署指南.md](docs/Dify部署指南.md) |
 | 测试怎么记、缺陷怎么归因 | [docs/testing.md](docs/testing.md) |
 | 谁负责什么 | [docs/team.md](docs/team.md) |
 | 为什么选这个方案 | [docs/方案比较.md](docs/方案比较.md) |
