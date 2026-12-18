@@ -48,9 +48,9 @@
 |---|---|---|
 | `knowledge/01-通用守则.md`、`04-消防应急.md` | 马权 | 提 issue，不直接改 |
 | `knowledge/02-试剂常识.md` | 张钊源 | 同上 |
-| `knowledge/03-废液管理.md`、`05-应急处置.md` | 程子欣 | 同上 |
+| `knowledge/03-废液管理.md`、`05-应急处置.md` | 干子欣 | 同上 |
 | `docs/prompts/` | 张钊源 | 同上 |
-| `docs/testing.md` | 程子欣 | 同上 |
+| `docs/testing.md` | 干子欣 | 同上 |
 | `docs/project.md`、`docs/team.md`、`README.md`、`docs/report.md` | 马权 | 同上 |
 | `dify/`、`docs/screenshots/` | 程凯睿 | 同上 |
 | `scripts/`、`.github/`、`AGENTS.md`、`docs/任务书.md` | 共同维护 | 改之前开 issue |
