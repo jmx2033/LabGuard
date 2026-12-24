@@ -26,3 +26,8 @@ desktop.ini
 docs/screenshots/*.psd
 docs/screenshots/*.raw
 docs/screenshots/*.mp4
+
+# 学校手册原文：只作本地取证用，不入库（版权 + 体积）
+# 换了文件名就把新名字加在这行下面
+1621927441609000841.pdf
+*实验室安全手册*.pdf
